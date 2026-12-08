@@ -1,0 +1,18 @@
+/* El menú móvil solo se anima al abrir: así no queda superpuesto al girar el teléfono */
+nav{transition:none}nav.open{animation:up .3s var(--ease)}
+/* Nuestra historia */
+.two>.soft-r.sq{aspect-ratio:1}
+.gate{position:fixed;inset:0;z-index:80;display:grid;place-items:center;text-align:center;padding:24px;color:#fff;background:radial-gradient(circle at 50% 30%,#4A177A,#12041F 70%);transition:opacity .8s,visibility .8s}
+.gate.off{opacity:0;visibility:hidden}.gate .eyebrow{justify-content:center;color:var(--mint)}.gate p{margin:14px 0 30px;color:#DDD2EC}.gate .btn{margin:6px}
+html:not(.js) .gate{display:none}
+.sound{position:fixed;left:16px;bottom:90px;z-index:55;border:1px solid var(--line);background:#fff;color:var(--violet);border-radius:99px;padding:11px 18px;font:700 .82rem 'Manrope';cursor:pointer;box-shadow:var(--shadow)}
+.sound[aria-pressed=true]{background:var(--violet);color:#fff}
+.story-hero{position:relative;height:min(760px,88svh);display:flex;align-items:flex-end;overflow:hidden;color:#fff;background:var(--night)}
+.story-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;opacity:.45;filter:blur(3px);scale:1.05}
+.story-hero .wrap{position:relative;padding-bottom:70px}.story-hero .eyebrow{color:var(--mint)}
+.film{text-align:center}.film .head{margin-inline:auto}.film .eyebrow{justify-content:center}.film .lead{margin-inline:auto}
+.film video{width:min(720px,100%);aspect-ratio:1;border-radius:24px;background:#000;box-shadow:0 40px 90px -30px #000}.film .fine{color:#BFB2D2}
+.chap{display:grid;gap:28px;align-items:center;margin-bottom:clamp(72px,10vw,140px)}
+.chap h2{font-size:clamp(1.9rem,3.4vw,3rem);margin:8px 0 14px}.chap p{font:300 1.22rem/1.7 var(--serif);color:var(--gray)}.chap .media{aspect-ratio:1}
+@media(min-width:960px){.chap{grid-template-columns:1.15fr .85fr;gap:72px}.chap:nth-child(even) figure{order:2}.sound{bottom:24px}}
+@media(min-width:1180px) and (max-width:1439px){nav{gap:16px}.tel{display:none}}
